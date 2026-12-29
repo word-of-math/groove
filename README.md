@@ -13,6 +13,8 @@ It works with:
 - LIFX and WLED over Wi-Fi
 - anything Home Assistant already controls, such as Hue
 
+It's new, and so far it has only been tested with simulated lights.
+
 ## Get it running
 
 You need Docker. For Bluetooth lights, the server also needs a Bluetooth adapter and BlueZ:
@@ -200,4 +202,5 @@ The Bluetooth messages were worked out by [elkbledom](https://github.com/dave-co
 and [uantii-hex-ble](https://github.com/rnodern/uantii-hex-ble). The web app uses
 [Preact](https://preactjs.com) and [htm](https://github.com/developit/htm), and the fonts
 [Onest](https://github.com/googlefonts/onest) and
-[JetBrains Mono](https://www.jetbrains.com/lp/mono/). Their licenses are in [licenses](licenses).
+[JetBrains Mono](https://www.jetbrains.com/lp/mono/). The licenses of the parts included here are in
+[licenses](licenses).
