@@ -1,0 +1,12 @@
+# Trade places: two colors swap sides
+groove My groove
+tempo 100
+
+one = coral
+two = violet
+
+swap | one two |
+back | two one |
+
+swap --> headboard
+back --> left & right

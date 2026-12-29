@@ -1,0 +1,10 @@
+groove Sunrise
+once over 20 min
+
+night = red 6%
+dawn  = orange 45%
+day   = warm white
+
+rise | night ~ dawn ~ ~ day |
+
+rise --> everything

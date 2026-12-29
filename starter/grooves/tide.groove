@@ -1,0 +1,10 @@
+groove Tide
+tempo 44
+
+deep  = blue 35%
+foam  = cyan 95%
+shore = teal 60%
+
+swell | deep ~ foam ~ shore ~ |
+
+swell --> left --> headboard --> right

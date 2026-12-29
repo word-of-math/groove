@@ -1,0 +1,25 @@
+services:
+  groove:
+    build: .
+    container_name: groove
+    restart: unless-stopped
+    # Wi-Fi lights are found by calling out on your network, so Groove has to be on it too.
+    network_mode: host
+    # Ubuntu keeps containers away from the server's Bluetooth without this.
+    security_opt:
+      - apparmor=unconfined
+    volumes:
+      # Your grooves, themes, rooms and home.profile.
+      - ./data:/data
+      # The way to the server's Bluetooth.
+      - /run/dbus:/run/dbus:ro
+    environment:
+      # Your own values go in a file called .env, next to this one. See .env.example.
+      TZ: ${TZ:-America/Chicago}
+      GROOVE_PORT: ${GROOVE_PORT:-1970}
+      MQTT_HOST: ${MQTT_HOST:-}
+      MQTT_USER: ${MQTT_USER:-}
+      MQTT_PASSWORD: ${MQTT_PASSWORD:-}
+      HA_URL: ${HA_URL:-}
+      HA_TOKEN: ${HA_TOKEN:-}
+      BLUETOOTH_ADAPTER: ${BLUETOOTH_ADAPTER:-}

@@ -1,0 +1,10 @@
+groove Fireflies
+tempo 66
+
+dusk  = green 12%
+blink = lime 95%
+
+bug | dusk - blink? ~ dusk - - |
+
+bug --> left -- 3 beats --> headboard
+bug --> right

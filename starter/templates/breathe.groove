@@ -1,0 +1,10 @@
+# Breathe: one color, slowly in and out
+groove My groove
+tempo 30
+
+calm = teal 80%
+rest = teal 10%
+
+breath | rest ~ calm ~ |
+
+breath --> everything

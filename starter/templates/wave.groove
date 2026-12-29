@@ -1,0 +1,10 @@
+# Wave: travels from light to light
+groove My groove
+tempo 90
+
+crest = sky 100%
+still = blue 15%
+
+wave | crest still - - |
+
+wave --> left --> headboard --> right

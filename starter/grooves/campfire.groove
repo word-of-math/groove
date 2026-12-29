@@ -1,0 +1,12 @@
+groove Campfire
+tempo 80
+
+ember = orange 45%
+flame = gold 90%
+coal  = red 20%
+
+fire | ember flame? coal flame |
+glow | coal  ~      ember ~    |
+
+fire --> headboard
+glow --> left & right

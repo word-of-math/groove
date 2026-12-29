@@ -1,0 +1,12 @@
+groove Aurora
+tempo 36
+
+mint   = mint 80%
+violet = violet 75%
+night  = indigo 18%
+
+sky  | night ~ mint ~ violet ~ |
+edge | mint ~ night ~ |
+
+sky  --> headboard
+edge --> left -- 2 beats --> right

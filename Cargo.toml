@@ -1,0 +1,29 @@
+[package]
+name = "groove"
+version = "0.1.0"
+rust-version = "1.88"
+repository = "https://github.com/word-of-math/groove"
+edition = "2024"
+description = "Smart lights that play patterns you write by hand"
+
+[dependencies]
+axum = "0.8"
+crossterm = "0.29"
+futures-util = { version = "0.3", default-features = false }
+if-addrs = "0.16"
+jiff = { version = "0.2", features = ["serde", "tzdb-bundle-always"] }
+regex-lite = "0.1"
+rumqttc = { version = "0.25", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["fs", "macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
+tokio-stream = { version = "0.1", features = ["sync"] }
+ureq = { version = "3", default-features = false, features = ["json", "rustls"] }
+zbus = { version = "6", default-features = false, features = ["proxy", "tokio"] }
+
+[dev-dependencies]
+zbus = { version = "6", default-features = false, features = ["object-manager", "service", "tokio"] }
+
+[profile.release]
+lto = "thin"
+strip = true

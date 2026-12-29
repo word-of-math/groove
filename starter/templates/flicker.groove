@@ -1,0 +1,10 @@
+# Flicker: like a candle, a little random
+groove My groove
+tempo 140
+
+low  = candle 40%
+high = gold 80%
+
+candle | low high? low? high low - |
+
+candle --> headboard --> left --> right
